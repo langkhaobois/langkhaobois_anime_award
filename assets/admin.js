@@ -28,6 +28,13 @@ let poll;
 let data; // { tally, summary, total }
 
 // ---------- auth ----------
+// Supabase ล็อกอินด้วยอีเมล: พิมพ์แค่ชื่อผู้ใช้ได้ ระบบเติมโดเมนให้ (พิมพ์อีเมลเต็มก็ได้)
+const USERNAME_DOMAIN = 'langkhaobois.local';
+const toEmail = (v) => {
+  const s = String(v).trim().toLowerCase();
+  return s.includes('@') ? s : `${s}@${USERNAME_DOMAIN}`;
+};
+
 function showLogin(errorText) {
   app.replaceChildren(document.getElementById('tpl-login').content.cloneNode(true));
   const form = document.getElementById('login-form');
@@ -40,12 +47,12 @@ function showLogin(errorText) {
     err.hidden = true;
     const fd = new FormData(form);
     const { error } = await sb.auth.signInWithPassword({
-      email: fd.get('email'),
+      email: toEmail(fd.get('email')),
       password: fd.get('password'),
     });
     btn.disabled = false;
     if (error) {
-      err.textContent = 'อีเมลหรือรหัสผ่านไม่ถูกต้อง';
+      err.textContent = 'ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง';
       err.hidden = false;
       return;
     }
