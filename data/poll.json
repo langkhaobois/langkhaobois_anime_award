@@ -1,0 +1,925 @@
+{
+  "pollId": "langkhao-2026",
+  "title": "หลังเขาท้ายปี — Anime Awards 2026",
+  "categories": [
+    {
+      "id": "action-or-adventure",
+      "name": "Action or Adventure",
+      "maxChoices": 2,
+      "options": [
+        {
+          "id": "black-clover-2nd-season",
+          "title": "Black Clover 2nd Season",
+          "image": "images/black-clover-2nd-season.webp"
+        },
+        {
+          "id": "bleach-sennen-kessen-hen-kashin-tan",
+          "title": "Bleach: Sennen Kessen-hen - Kashin-tan",
+          "image": "images/bleach-sennen-kessen-hen-kashin-tan.webp"
+        },
+        {
+          "id": "cyberpunk-edgerunners-2",
+          "title": "Cyberpunk: Edgerunners 2",
+          "image": "images/cyberpunk-edgerunners-2.webp"
+        },
+        {
+          "id": "dorohedoro-season-2",
+          "title": "Dorohedoro Season 2",
+          "image": "images/dorohedoro-season-2.webp"
+        },
+        {
+          "id": "dr-stone-science-future-part-3",
+          "title": "Dr. Stone: Science Future Part 3",
+          "image": "images/dr-stone-science-future-part-3.webp"
+        },
+        {
+          "id": "dragon-ball-super-beerus",
+          "title": "Dragon Ball Super: Beerus",
+          "image": "images/dragon-ball-super-beerus.webp"
+        },
+        {
+          "id": "enen-no-shouboutai-san-no-shou-part-2",
+          "title": "Enen no Shouboutai: San no Shou Part 2",
+          "image": "images/enen-no-shouboutai-san-no-shou-part-2.webp"
+        },
+        {
+          "id": "fate-strange-fake",
+          "title": "Fate/strange Fake",
+          "image": "images/fate-strange-fake.webp"
+        },
+        {
+          "id": "golden-kamuy-saishuushou",
+          "title": "Golden Kamuy: Saishuushou",
+          "image": "images/golden-kamuy-saishuushou.webp"
+        },
+        {
+          "id": "jigokuraku-2nd-season",
+          "title": "Jigokuraku 2nd Season",
+          "image": "images/jigokuraku-2nd-season.webp"
+        },
+        {
+          "id": "jojo-no-kimyou-na-bouken-steel-ball-run",
+          "title": "JoJo no Kimyou na Bouken: Steel Ball Run",
+          "image": "images/jojo-no-kimyou-na-bouken-steel-ball-run.webp"
+        },
+        {
+          "id": "jujutsu-kaisen-shimetsu-kaiyuu",
+          "title": "Jujutsu Kaisen: Shimetsu Kaiyuu",
+          "image": "images/jujutsu-kaisen-shimetsu-kaiyuu.webp"
+        },
+        {
+          "id": "kill-ao",
+          "title": "Kill AO",
+          "image": "images/kill-ao.webp"
+        },
+        {
+          "id": "mahou-shoujo-lyrical-nanoha-exceeds-gun-blaze-vengeance",
+          "title": "Mahou Shoujo Lyrical Nanoha EXCEEDS: Gun Blaze Vengeance",
+          "image": "images/mahou-shoujo-lyrical-nanoha-exceeds-gun-blaze-vengeance.webp"
+        },
+        {
+          "id": "mushoku-tensei-iii-isekai-ittara-honki-dasu",
+          "title": "Mushoku Tensei III: Isekai Ittara Honki Dasu",
+          "image": "images/mushoku-tensei-iii-isekai-ittara-honki-dasu.webp"
+        },
+        {
+          "id": "tsue-to-tsurugi-no-wistoria-season-2",
+          "title": "Tsue to Tsurugi no Wistoria Season 2",
+          "image": "images/tsue-to-tsurugi-no-wistoria-season-2.webp"
+        },
+        {
+          "id": "vigilante-boku-no-hero-academia-illegals-2nd-season",
+          "title": "Vigilante: Boku no Hero Academia Illegals 2nd Season",
+          "image": "images/vigilante-boku-no-hero-academia-illegals-2nd-season.webp"
+        },
+        {
+          "id": "yomi-no-tsugai",
+          "title": "Yomi no Tsugai",
+          "image": "images/yomi-no-tsugai.webp"
+        },
+        {
+          "id": "youjo-senki-ii",
+          "title": "Youjo Senki II",
+          "image": "images/youjo-senki-ii.webp"
+        },
+        {
+          "id": "yuusha-kei-ni-shosu-choubatsu-yuusha-9004-tai-keimu-kiroku",
+          "title": "Yuusha-kei ni Shosu: Choubatsu Yuusha 9004-tai Keimu Kiroku",
+          "image": "images/yuusha-kei-ni-shosu-choubatsu-yuusha-9004-tai-keimu-kiroku.webp"
+        }
+      ]
+    },
+    {
+      "id": "comedy",
+      "name": "Comedy",
+      "maxChoices": 2,
+      "options": [
+        {
+          "id": "choujun-choujou-senpai",
+          "title": "Choujun! Choujou-senpai",
+          "image": "images/choujun-choujou-senpai.webp"
+        },
+        {
+          "id": "class-de-2-banme-ni-kawaii-onnanoko-to-tomodachi-ni-natta",
+          "title": "Class de 2-banme ni Kawaii Onnanoko to Tomodachi ni Natta",
+          "image": "images/class-de-2-banme-ni-kawaii-onnanoko-to-tomodachi-ni-natta.webp"
+        },
+        {
+          "id": "fx-senshi-kurumi-chan",
+          "title": "FX Senshi Kurumi-chan",
+          "image": "images/fx-senshi-kurumi-chan.webp"
+        },
+        {
+          "id": "ganbare-nakamura-kun",
+          "title": "Ganbare! Nakamura-kun!!",
+          "image": "images/ganbare-nakamura-kun.webp"
+        },
+        {
+          "id": "grand-blue-season-3",
+          "title": "Grand Blue Season 3",
+          "image": "images/grand-blue-season-3.webp"
+        },
+        {
+          "id": "kamiina-botan-yoeru-sugata-wa-yuri-no-hana",
+          "title": "Kamiina Botan, Yoeru Sugata wa Yuri no Hana",
+          "image": "images/kamiina-botan-yoeru-sugata-wa-yuri-no-hana.webp"
+        },
+        {
+          "id": "kimi-no-koto-ga-daidaidaidaidaisuki-na-100-nin-no-kanojo-3rd",
+          "title": "Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo 3rd Season",
+          "image": "images/kimi-no-koto-ga-daidaidaidaidaisuki-na-100-nin-no-kanojo-3rd.webp"
+        },
+        {
+          "id": "kill-ao",
+          "title": "Kill AO",
+          "image": "images/kill-ao.webp"
+        },
+        {
+          "id": "kore-kaite-shine",
+          "title": "Kore Kaite Shine",
+          "image": "images/kore-kaite-shine.webp"
+        },
+        {
+          "id": "marriagetoxin",
+          "title": "Marriagetoxin",
+          "image": "images/marriagetoxin.webp"
+        },
+        {
+          "id": "niwatori-fighter",
+          "title": "Niwatori Fighter",
+          "image": "images/niwatori-fighter.webp"
+        },
+        {
+          "id": "seihantai-na-kimi-to-boku",
+          "title": "Seihantai na Kimi to Boku",
+          "image": "images/seihantai-na-kimi-to-boku.webp"
+        },
+        {
+          "id": "seitokai-ni-mo-ana-wa-aru",
+          "title": "Seitokai ni mo Ana wa Aru!",
+          "image": "images/seitokai-ni-mo-ana-wa-aru.webp"
+        },
+        {
+          "id": "super-no-ura-de-yani-suu-futari",
+          "title": "Super no Ura de Yani Suu Futari",
+          "image": "images/super-no-ura-de-yani-suu-futari.webp"
+        },
+        {
+          "id": "tai-ari-deshita-ojousama-wa-kakutou-game-nante-shinai",
+          "title": "Tai-Ari deshita.: Ojousama wa Kakutou Game Nante Shinai",
+          "image": "images/tai-ari-deshita-ojousama-wa-kakutou-game-nante-shinai.webp"
+        },
+        {
+          "id": "toujima-tanzaburou-wa-kamen-rider-ni-naritai",
+          "title": "Toujima Tanzaburou wa Kamen Rider ni Naritai",
+          "image": "images/toujima-tanzaburou-wa-kamen-rider-ni-naritai.webp"
+        },
+        {
+          "id": "tsuihou-sareta-cheat-fuyo-majutsushi-wa-kimama-na-second",
+          "title": "Tsuihou sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka suru. Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?",
+          "image": "images/tsuihou-sareta-cheat-fuyo-majutsushi-wa-kimama-na-second.webp"
+        },
+        {
+          "id": "yani-neko",
+          "title": "Yani Neko",
+          "image": "images/yani-neko.webp"
+        }
+      ]
+    },
+    {
+      "id": "drama",
+      "name": "Drama",
+      "maxChoices": 2,
+      "options": [
+        {
+          "id": "aishiteru-game-wo-owarasetai",
+          "title": "Aishiteru Game wo Owarasetai",
+          "image": "images/aishiteru-game-wo-owarasetai.webp"
+        },
+        {
+          "id": "ao-ashi-season-2",
+          "title": "Ao Ashi Season 2",
+          "image": "images/ao-ashi-season-2.webp"
+        },
+        {
+          "id": "ao-no-hako-season-2",
+          "title": "Ao no Hako Season 2",
+          "image": "images/ao-no-hako-season-2.webp"
+        },
+        {
+          "id": "bang-dream-yume-mita",
+          "title": "BanG Dream! Yume∞Mita",
+          "image": "images/bang-dream-yume-mita.webp"
+        },
+        {
+          "id": "fool-night",
+          "title": "Fool Night",
+          "image": "images/fool-night.webp"
+        },
+        {
+          "id": "futsutsuka-na-akujo-de-wa-gozaimasu-ga",
+          "title": "Futsutsuka na Akujo de wa Gozaimasu ga",
+          "image": "images/futsutsuka-na-akujo-de-wa-gozaimasu-ga.webp"
+        },
+        {
+          "id": "ikoku-nikki",
+          "title": "Ikoku Nikki",
+          "image": "images/ikoku-nikki.webp"
+        },
+        {
+          "id": "kimi-ga-shinu-made-koi-wo-shitai",
+          "title": "Kimi ga Shinu made Koi wo Shitai",
+          "image": "images/kimi-ga-shinu-made-koi-wo-shitai.webp"
+        },
+        {
+          "id": "koori-no-jouheki",
+          "title": "Koori no Jouheki",
+          "image": "images/koori-no-jouheki.webp"
+        },
+        {
+          "id": "kore-kaite-shine",
+          "title": "Kore Kaite Shine",
+          "image": "images/kore-kaite-shine.webp"
+        },
+        {
+          "id": "nippon-sangoku",
+          "title": "Nippon Sangoku",
+          "image": "images/nippon-sangoku.webp"
+        },
+        {
+          "id": "oshi-no-ko-3rd-season",
+          "title": "[Oshi no Ko] 3rd Season",
+          "image": "images/oshi-no-ko-3rd-season.webp"
+        },
+        {
+          "id": "re-zero-kara-hajimeru-isekai-seikatsu-4th-season",
+          "title": "Re:Zero kara Hajimeru Isekai Seikatsu 4th Season",
+          "image": "images/re-zero-kara-hajimeru-isekai-seikatsu-4th-season.webp"
+        },
+        {
+          "id": "sayonara-lara",
+          "title": "Sayonara Lara",
+          "image": "images/sayonara-lara.webp"
+        },
+        {
+          "id": "sousou-no-frieren-2nd-season",
+          "title": "Sousou no Frieren 2nd Season",
+          "image": "images/sousou-no-frieren-2nd-season.webp"
+        },
+        {
+          "id": "tenmaku-no-jaadugar",
+          "title": "Tenmaku no Jaadugar",
+          "image": "images/tenmaku-no-jaadugar.webp"
+        },
+        {
+          "id": "toumei-na-yoru-ni-kakeru-kimi-to",
+          "title": "Toumei na Yoru ni Kakeru Kimi to",
+          "image": "images/toumei-na-yoru-ni-kakeru-kimi-to.webp"
+        },
+        {
+          "id": "uruwashi-no-yoi-no-tsuki",
+          "title": "Uruwashi no Yoi no Tsuki",
+          "image": "images/uruwashi-no-yoi-no-tsuki.webp"
+        },
+        {
+          "id": "youkoso-jitsuryoku-shijou-shugi-no-kyoushitsu-e-4th-season",
+          "title": "Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e 4th Season",
+          "image": "images/youkoso-jitsuryoku-shijou-shugi-no-kyoushitsu-e-4th-season.webp"
+        }
+      ]
+    },
+    {
+      "id": "fantasy",
+      "name": "Fantasy",
+      "maxChoices": 2,
+      "options": [
+        {
+          "id": "black-clover-2nd-season",
+          "title": "Black Clover 2nd Season",
+          "image": "images/black-clover-2nd-season.webp"
+        },
+        {
+          "id": "dorohedoro-season-2",
+          "title": "Dorohedoro Season 2",
+          "image": "images/dorohedoro-season-2.webp"
+        },
+        {
+          "id": "fate-strange-fake",
+          "title": "Fate/strange Fake",
+          "image": "images/fate-strange-fake.webp"
+        },
+        {
+          "id": "futsutsuka-na-akujo-de-wa-gozaimasu-ga",
+          "title": "Futsutsuka na Akujo de wa Gozaimasu ga",
+          "image": "images/futsutsuka-na-akujo-de-wa-gozaimasu-ga.webp"
+        },
+        {
+          "id": "himesama-goumon-no-jikan-desu-2nd-season",
+          "title": "Himesama \"Goumon\" no Jikan desu 2nd Season",
+          "image": "images/himesama-goumon-no-jikan-desu-2nd-season.webp"
+        },
+        {
+          "id": "kimi-ga-shinu-made-koi-wo-shitai",
+          "title": "Kimi ga Shinu made Koi wo Shitai",
+          "image": "images/kimi-ga-shinu-made-koi-wo-shitai.webp"
+        },
+        {
+          "id": "mahou-shoujo-lyrical-nanoha-exceeds-gun-blaze-vengeance",
+          "title": "Mahou Shoujo Lyrical Nanoha EXCEEDS: Gun Blaze Vengeance",
+          "image": "images/mahou-shoujo-lyrical-nanoha-exceeds-gun-blaze-vengeance.webp"
+        },
+        {
+          "id": "mairimashita-iruma-kun-4th-season",
+          "title": "Mairimashita! Iruma-kun 4th Season",
+          "image": "images/mairimashita-iruma-kun-4th-season.webp"
+        },
+        {
+          "id": "mushoku-tensei-iii-isekai-ittara-honki-dasu",
+          "title": "Mushoku Tensei III: Isekai Ittara Honki Dasu",
+          "image": "images/mushoku-tensei-iii-isekai-ittara-honki-dasu.webp"
+        },
+        {
+          "id": "re-zero-kara-hajimeru-isekai-seikatsu-4th-season",
+          "title": "Re:Zero kara Hajimeru Isekai Seikatsu 4th Season",
+          "image": "images/re-zero-kara-hajimeru-isekai-seikatsu-4th-season.webp"
+        },
+        {
+          "id": "sayonara-lara",
+          "title": "Sayonara Lara",
+          "image": "images/sayonara-lara.webp"
+        },
+        {
+          "id": "sousou-no-frieren-2nd-season",
+          "title": "Sousou no Frieren 2nd Season",
+          "image": "images/sousou-no-frieren-2nd-season.webp"
+        },
+        {
+          "id": "tensei-shitara-slime-datta-ken-4th-season",
+          "title": "Tensei Shitara Slime Datta Ken 4th Season",
+          "image": "images/tensei-shitara-slime-datta-ken-4th-season.webp"
+        },
+        {
+          "id": "tongari-boushi-no-atelier",
+          "title": "Tongari Boushi no Atelier",
+          "image": "images/tongari-boushi-no-atelier.webp"
+        },
+        {
+          "id": "tsue-to-tsurugi-no-wistoria-season-2",
+          "title": "Tsue to Tsurugi no Wistoria Season 2",
+          "image": "images/tsue-to-tsurugi-no-wistoria-season-2.webp"
+        },
+        {
+          "id": "tsuihou-sareta-cheat-fuyo-majutsushi-wa-kimama-na-second",
+          "title": "Tsuihou sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka suru. Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?",
+          "image": "images/tsuihou-sareta-cheat-fuyo-majutsushi-wa-kimama-na-second.webp"
+        },
+        {
+          "id": "yomi-no-tsugai",
+          "title": "Yomi no Tsugai",
+          "image": "images/yomi-no-tsugai.webp"
+        },
+        {
+          "id": "youjo-senki-ii",
+          "title": "Youjo Senki II",
+          "image": "images/youjo-senki-ii.webp"
+        },
+        {
+          "id": "yuusha-kei-ni-shosu-choubatsu-yuusha-9004-tai-keimu-kiroku",
+          "title": "Yuusha-kei ni Shosu: Choubatsu Yuusha 9004-tai Keimu Kiroku",
+          "image": "images/yuusha-kei-ni-shosu-choubatsu-yuusha-9004-tai-keimu-kiroku.webp"
+        }
+      ]
+    },
+    {
+      "id": "music",
+      "name": "Music",
+      "maxChoices": 2,
+      "options": [
+        {
+          "id": "bang-dream-yume-mita",
+          "title": "BanG Dream! Yume∞Mita",
+          "image": "images/bang-dream-yume-mita.webp"
+        },
+        {
+          "id": "ghost-concert-missing-songs",
+          "title": "Ghost Concert: Missing Songs",
+          "image": "images/ghost-concert-missing-songs.webp"
+        },
+        {
+          "id": "mayonaka-heart-tune",
+          "title": "Mayonaka Heart Tune",
+          "image": "images/mayonaka-heart-tune.webp"
+        },
+        {
+          "id": "onegai-aipri",
+          "title": "Onegai AiPri",
+          "image": "images/onegai-aipri.webp"
+        },
+        {
+          "id": "tamon-kun-ima-docchi",
+          "title": "Tamon-kun Ima Docchi!?",
+          "image": "images/tamon-kun-ima-docchi.webp"
+        },
+        {
+          "id": "the-world-is-dancing",
+          "title": "The World Is Dancing",
+          "image": "images/the-world-is-dancing.webp"
+        }
+      ]
+    },
+    {
+      "id": "mystery-or-psychological",
+      "name": "Mystery or Psychological",
+      "maxChoices": 2,
+      "options": [
+        {
+          "id": "darwin-jihen",
+          "title": "Darwin Jihen",
+          "image": "images/darwin-jihen.webp"
+        },
+        {
+          "id": "fool-night",
+          "title": "Fool Night",
+          "image": "images/fool-night.webp"
+        },
+        {
+          "id": "futsutsuka-na-akujo-de-wa-gozaimasu-ga",
+          "title": "Futsutsuka na Akujo de wa Gozaimasu ga",
+          "image": "images/futsutsuka-na-akujo-de-wa-gozaimasu-ga.webp"
+        },
+        {
+          "id": "fx-senshi-kurumi-chan",
+          "title": "FX Senshi Kurumi-chan",
+          "image": "images/fx-senshi-kurumi-chan.webp"
+        },
+        {
+          "id": "kusuriya-no-hitorigoto-3rd-season",
+          "title": "Kusuriya no Hitorigoto 3rd Season",
+          "image": "images/kusuriya-no-hitorigoto-3rd-season.webp"
+        },
+        {
+          "id": "liar-game",
+          "title": "Liar Game",
+          "image": "images/liar-game.webp"
+        },
+        {
+          "id": "mahou-shoujo-ikusei-keikaku-restart",
+          "title": "Mahou Shoujo Ikusei Keikaku: Restart",
+          "image": "images/mahou-shoujo-ikusei-keikaku-restart.webp"
+        },
+        {
+          "id": "meitantei-precure",
+          "title": "Meitantei Precure!",
+          "image": "images/meitantei-precure.webp"
+        },
+        {
+          "id": "oshi-no-ko-3rd-season",
+          "title": "[Oshi no Ko] 3rd Season",
+          "image": "images/oshi-no-ko-3rd-season.webp"
+        },
+        {
+          "id": "re-zero-kara-hajimeru-isekai-seikatsu-4th-season",
+          "title": "Re:Zero kara Hajimeru Isekai Seikatsu 4th Season",
+          "image": "images/re-zero-kara-hajimeru-isekai-seikatsu-4th-season.webp"
+        },
+        {
+          "id": "shibou-yuugi-de-meshi-wo-kuu",
+          "title": "Shibou Yuugi de Meshi wo Kuu.",
+          "image": "images/shibou-yuugi-de-meshi-wo-kuu.webp"
+        },
+        {
+          "id": "youkoso-jitsuryoku-shijou-shugi-no-kyoushitsu-e-4th-season",
+          "title": "Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e 4th Season",
+          "image": "images/youkoso-jitsuryoku-shijou-shugi-no-kyoushitsu-e-4th-season.webp"
+        }
+      ]
+    },
+    {
+      "id": "romance",
+      "name": "Romance",
+      "maxChoices": 2,
+      "options": [
+        {
+          "id": "aishiteru-game-wo-owarasetai",
+          "title": "Aishiteru Game wo Owarasetai",
+          "image": "images/aishiteru-game-wo-owarasetai.webp"
+        },
+        {
+          "id": "ao-no-hako-season-2",
+          "title": "Ao no Hako Season 2",
+          "image": "images/ao-no-hako-season-2.webp"
+        },
+        {
+          "id": "choujun-choujou-senpai",
+          "title": "Choujun! Choujou-senpai",
+          "image": "images/choujun-choujou-senpai.webp"
+        },
+        {
+          "id": "class-de-2-banme-ni-kawaii-onnanoko-to-tomodachi-ni-natta",
+          "title": "Class de 2-banme ni Kawaii Onnanoko to Tomodachi ni Natta",
+          "image": "images/class-de-2-banme-ni-kawaii-onnanoko-to-tomodachi-ni-natta.webp"
+        },
+        {
+          "id": "ganbare-nakamura-kun",
+          "title": "Ganbare! Nakamura-kun!!",
+          "image": "images/ganbare-nakamura-kun.webp"
+        },
+        {
+          "id": "kimi-ga-shinu-made-koi-wo-shitai",
+          "title": "Kimi ga Shinu made Koi wo Shitai",
+          "image": "images/kimi-ga-shinu-made-koi-wo-shitai.webp"
+        },
+        {
+          "id": "kimi-no-koto-ga-daidaidaidaidaisuki-na-100-nin-no-kanojo-3rd",
+          "title": "Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo 3rd Season",
+          "image": "images/kimi-no-koto-ga-daidaidaidaidaisuki-na-100-nin-no-kanojo-3rd.webp"
+        },
+        {
+          "id": "koori-no-jouheki",
+          "title": "Koori no Jouheki",
+          "image": "images/koori-no-jouheki.webp"
+        },
+        {
+          "id": "marriagetoxin",
+          "title": "Marriagetoxin",
+          "image": "images/marriagetoxin.webp"
+        },
+        {
+          "id": "otome-kaijuu-carameliser",
+          "title": "Otome Kaijuu Caraméliser",
+          "image": "images/otome-kaijuu-carameliser.webp"
+        },
+        {
+          "id": "sayonara-lara",
+          "title": "Sayonara Lara",
+          "image": "images/sayonara-lara.webp"
+        },
+        {
+          "id": "seihantai-na-kimi-to-boku",
+          "title": "Seihantai na Kimi to Boku",
+          "image": "images/seihantai-na-kimi-to-boku.webp"
+        },
+        {
+          "id": "super-no-ura-de-yani-suu-futari",
+          "title": "Super no Ura de Yani Suu Futari",
+          "image": "images/super-no-ura-de-yani-suu-futari.webp"
+        },
+        {
+          "id": "toumei-na-yoru-ni-kakeru-kimi-to",
+          "title": "Toumei na Yoru ni Kakeru Kimi to",
+          "image": "images/toumei-na-yoru-ni-kakeru-kimi-to.webp"
+        },
+        {
+          "id": "uruwashi-no-yoi-no-tsuki",
+          "title": "Uruwashi no Yoi no Tsuki",
+          "image": "images/uruwashi-no-yoi-no-tsuki.webp"
+        }
+      ]
+    },
+    {
+      "id": "sci-fi-or-mecha",
+      "name": "Sci-Fi or Mecha",
+      "maxChoices": 2,
+      "options": [
+        {
+          "id": "cyberpunk-edgerunners-2",
+          "title": "Cyberpunk: Edgerunners 2",
+          "image": "images/cyberpunk-edgerunners-2.webp"
+        },
+        {
+          "id": "dr-stone-science-future-part-3",
+          "title": "Dr. Stone: Science Future Part 3",
+          "image": "images/dr-stone-science-future-part-3.webp"
+        },
+        {
+          "id": "fool-night",
+          "title": "Fool Night",
+          "image": "images/fool-night.webp"
+        },
+        {
+          "id": "juuou-mujin-dandivine",
+          "title": "Juuou Mujin Dandivine",
+          "image": "images/juuou-mujin-dandivine.webp"
+        },
+        {
+          "id": "koukaku-kidoutai-the-ghost-in-the-shell",
+          "title": "Koukaku Kidoutai: The Ghost in the Shell",
+          "image": "images/koukaku-kidoutai-the-ghost-in-the-shell.webp"
+        },
+        {
+          "id": "mahou-shoujo-lyrical-nanoha-exceeds-gun-blaze-vengeance",
+          "title": "Mahou Shoujo Lyrical Nanoha EXCEEDS: Gun Blaze Vengeance",
+          "image": "images/mahou-shoujo-lyrical-nanoha-exceeds-gun-blaze-vengeance.webp"
+        },
+        {
+          "id": "mebius-dust",
+          "title": "Mebius Dust",
+          "image": "images/mebius-dust.webp"
+        },
+        {
+          "id": "mezametara-saikyou-soubi-to-uchuusen-mochi-datta-node",
+          "title": "Mezametara Saikyou Soubi to Uchuusen Mochi Datta node, Ikkodate Mezashite Youhei to shite Jiyuu ni Ikitai",
+          "image": "images/mezametara-saikyou-soubi-to-uchuusen-mochi-datta-node.webp"
+        },
+        {
+          "id": "nippon-sangoku",
+          "title": "Nippon Sangoku",
+          "image": "images/nippon-sangoku.webp"
+        },
+        {
+          "id": "snowball-earth",
+          "title": "Snowball Earth",
+          "image": "images/snowball-earth.webp"
+        },
+        {
+          "id": "trigun-stargaze",
+          "title": "Trigun Stargaze",
+          "image": "images/trigun-stargaze.webp"
+        }
+      ]
+    },
+    {
+      "id": "slice-of-life",
+      "name": "Slice of Life",
+      "maxChoices": 2,
+      "options": [
+        {
+          "id": "class-de-2-banme-ni-kawaii-onnanoko-to-tomodachi-ni-natta",
+          "title": "Class de 2-banme ni Kawaii Onnanoko to Tomodachi ni Natta",
+          "image": "images/class-de-2-banme-ni-kawaii-onnanoko-to-tomodachi-ni-natta.webp"
+        },
+        {
+          "id": "ganbare-nakamura-kun",
+          "title": "Ganbare! Nakamura-kun!!",
+          "image": "images/ganbare-nakamura-kun.webp"
+        },
+        {
+          "id": "grand-blue-season-3",
+          "title": "Grand Blue Season 3",
+          "image": "images/grand-blue-season-3.webp"
+        },
+        {
+          "id": "ikoku-nikki",
+          "title": "Ikoku Nikki",
+          "image": "images/ikoku-nikki.webp"
+        },
+        {
+          "id": "kamiina-botan-yoeru-sugata-wa-yuri-no-hana",
+          "title": "Kamiina Botan, Yoeru Sugata wa Yuri no Hana",
+          "image": "images/kamiina-botan-yoeru-sugata-wa-yuri-no-hana.webp"
+        },
+        {
+          "id": "kirei-ni-shite-moraemasu-ka",
+          "title": "Kirei ni Shite Moraemasu ka.",
+          "image": "images/kirei-ni-shite-moraemasu-ka.webp"
+        },
+        {
+          "id": "koori-no-jouheki",
+          "title": "Koori no Jouheki",
+          "image": "images/koori-no-jouheki.webp"
+        },
+        {
+          "id": "kore-kaite-shine",
+          "title": "Kore Kaite Shine",
+          "image": "images/kore-kaite-shine.webp"
+        },
+        {
+          "id": "seihantai-na-kimi-to-boku",
+          "title": "Seihantai na Kimi to Boku",
+          "image": "images/seihantai-na-kimi-to-boku.webp"
+        },
+        {
+          "id": "super-no-ura-de-yani-suu-futari",
+          "title": "Super no Ura de Yani Suu Futari",
+          "image": "images/super-no-ura-de-yani-suu-futari.webp"
+        },
+        {
+          "id": "yani-neko",
+          "title": "Yani Neko",
+          "image": "images/yani-neko.webp"
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "name": "Sports",
+      "maxChoices": 2,
+      "options": [
+        {
+          "id": "ao-ashi-season-2",
+          "title": "Ao Ashi Season 2",
+          "image": "images/ao-ashi-season-2.webp"
+        },
+        {
+          "id": "ao-no-hako-season-2",
+          "title": "Ao no Hako Season 2",
+          "image": "images/ao-no-hako-season-2.webp"
+        },
+        {
+          "id": "baki-dou",
+          "title": "Baki-dou",
+          "image": "images/baki-dou.webp"
+        },
+        {
+          "id": "diamond-no-ace-act-ii",
+          "title": "Diamond no Ace: Act II",
+          "image": "images/diamond-no-ace-act-ii.webp"
+        },
+        {
+          "id": "honoo-no-toukyuujo-dodge-danko",
+          "title": "Honoo no Toukyuujo: Dodge Danko",
+          "image": "images/honoo-no-toukyuujo-dodge-danko.webp"
+        },
+        {
+          "id": "jojo-no-kimyou-na-bouken-steel-ball-run",
+          "title": "JoJo no Kimyou na Bouken: Steel Ball Run",
+          "image": "images/jojo-no-kimyou-na-bouken-steel-ball-run.webp"
+        },
+        {
+          "id": "medalist-2nd-season",
+          "title": "Medalist 2nd Season",
+          "image": "images/medalist-2nd-season.webp"
+        },
+        {
+          "id": "mf-ghost-3rd-season",
+          "title": "MF Ghost 3rd Season",
+          "image": "images/mf-ghost-3rd-season.webp"
+        },
+        {
+          "id": "shin-tennis-no-ouji-sama-u-17-world-cup",
+          "title": "Shin Tennis no Ouji-sama: U-17 World Cup",
+          "image": "images/shin-tennis-no-ouji-sama-u-17-world-cup.webp"
+        },
+        {
+          "id": "tai-ari-deshita-ojousama-wa-kakutou-game-nante-shinai",
+          "title": "Tai-Ari deshita.: Ojousama wa Kakutou Game Nante Shinai",
+          "image": "images/tai-ari-deshita-ojousama-wa-kakutou-game-nante-shinai.webp"
+        }
+      ]
+    },
+    {
+      "id": "supernatural",
+      "name": "Supernatural",
+      "maxChoices": 2,
+      "options": [
+        {
+          "id": "black-torch",
+          "title": "Black Torch",
+          "image": "images/black-torch.webp"
+        },
+        {
+          "id": "bleach-sennen-kessen-hen-kashin-tan",
+          "title": "Bleach: Sennen Kessen-hen - Kashin-tan",
+          "image": "images/bleach-sennen-kessen-hen-kashin-tan.webp"
+        },
+        {
+          "id": "enen-no-shouboutai-san-no-shou-part-2",
+          "title": "Enen no Shouboutai: San no Shou Part 2",
+          "image": "images/enen-no-shouboutai-san-no-shou-part-2.webp"
+        },
+        {
+          "id": "jigokuraku-2nd-season",
+          "title": "Jigokuraku 2nd Season",
+          "image": "images/jigokuraku-2nd-season.webp"
+        },
+        {
+          "id": "jujutsu-kaisen-shimetsu-kaiyuu",
+          "title": "Jujutsu Kaisen: Shimetsu Kaiyuu",
+          "image": "images/jujutsu-kaisen-shimetsu-kaiyuu.webp"
+        },
+        {
+          "id": "mahou-shoujo-ikusei-keikaku-restart",
+          "title": "Mahou Shoujo Ikusei Keikaku: Restart",
+          "image": "images/mahou-shoujo-ikusei-keikaku-restart.webp"
+        },
+        {
+          "id": "meitantei-precure",
+          "title": "Meitantei Precure!",
+          "image": "images/meitantei-precure.webp"
+        },
+        {
+          "id": "oshi-no-ko-3rd-season",
+          "title": "[Oshi no Ko] 3rd Season",
+          "image": "images/oshi-no-ko-3rd-season.webp"
+        },
+        {
+          "id": "otome-kaijuu-carameliser",
+          "title": "Otome Kaijuu Caraméliser",
+          "image": "images/otome-kaijuu-carameliser.webp"
+        },
+        {
+          "id": "vigilante-boku-no-hero-academia-illegals-2nd-season",
+          "title": "Vigilante: Boku no Hero Academia Illegals 2nd Season",
+          "image": "images/vigilante-boku-no-hero-academia-illegals-2nd-season.webp"
+        },
+        {
+          "id": "yomi-no-tsugai",
+          "title": "Yomi no Tsugai",
+          "image": "images/yomi-no-tsugai.webp"
+        }
+      ]
+    },
+    {
+      "id": "movie",
+      "name": "Movie",
+      "maxChoices": 2,
+      "options": [
+        {
+          "id": "chou-kaguya-hime",
+          "title": "Chou Kaguya-hime!",
+          "image": "images/chou-kaguya-hime.webp"
+        },
+        {
+          "id": "doko-yori-mo-tooi-basho-ni-iru-kimi-e",
+          "title": "Doko yori mo Tooi Basho ni Iru Kimi e",
+          "image": "images/doko-yori-mo-tooi-basho-ni-iru-kimi-e.webp"
+        },
+        {
+          "id": "eiga-chiikawa-ningyo-no-shima-no-himitsu",
+          "title": "Eiga Chiikawa: Ningyo no Shima no Himitsu",
+          "image": "images/eiga-chiikawa-ningyo-no-shima-no-himitsu.webp"
+        },
+        {
+          "id": "eiga-crayon-shin-chan-kaiki-watashi-no-youkai-natsuyasumi",
+          "title": "Eiga Crayon Shin-chan: Kaiki! Watashi no Youkai Natsuyasumi",
+          "image": "images/eiga-crayon-shin-chan-kaiki-watashi-no-youkai-natsuyasumi.webp"
+        },
+        {
+          "id": "eiga-doraemon-shin-nobita-no-kaitei-kiganjou",
+          "title": "Eiga Doraemon: Shin Nobita no Kaitei Kiganjou",
+          "image": "images/eiga-doraemon-shin-nobita-no-kaitei-kiganjou.webp"
+        },
+        {
+          "id": "eiga-meitantei-precure",
+          "title": "Eiga Meitantei Precure!",
+          "image": "images/eiga-meitantei-precure.webp"
+        },
+        {
+          "id": "gekijouban-mahou-shoujo-madoka-magica-walpurgis-no-kaiten",
+          "title": "Gekijouban Mahou Shoujo Madoka Magica: Walpurgis no Kaiten",
+          "image": "images/gekijouban-mahou-shoujo-madoka-magica-walpurgis-no-kaiten.webp"
+        },
+        {
+          "id": "gekijouban-mononoke-dai-san-shou",
+          "title": "Gekijouban Mononoke: Dai-san-shou",
+          "image": "images/gekijouban-mononoke-dai-san-shou.webp"
+        },
+        {
+          "id": "gintama-yoshiwara-enjou-hen",
+          "title": "Gintama: Yoshiwara Enjou-hen",
+          "image": "images/gintama-yoshiwara-enjou-hen.webp"
+        },
+        {
+          "id": "kidou-keisatsu-patlabor-ezy",
+          "title": "Kidou Keisatsu Patlabor EZY",
+          "image": "images/kidou-keisatsu-patlabor-ezy.webp"
+        },
+        {
+          "id": "kidou-senshi-gundam-senkou-no-hathaway-kiruke-no-majo",
+          "title": "Kidou Senshi Gundam: Senkou no Hathaway - Kiruke no Majo",
+          "image": "images/kidou-senshi-gundam-senkou-no-hathaway-kiruke-no-majo.webp"
+        },
+        {
+          "id": "meitantei-conan-dai-30-gou-satsujin-jiken",
+          "title": "Meitantei Conan: Dai 30-gou Satsujin Jiken",
+          "image": "images/meitantei-conan-dai-30-gou-satsujin-jiken.webp"
+        },
+        {
+          "id": "meitantei-conan-highway-no-datenshi",
+          "title": "Meitantei Conan: Highway no Datenshi",
+          "image": "images/meitantei-conan-highway-no-datenshi.webp"
+        },
+        {
+          "id": "seishun-buta-yarou-wa-dear-friend-no-yume-wo-minai",
+          "title": "Seishun Buta Yarou wa Dear Friend no Yume wo Minai",
+          "image": "images/seishun-buta-yarou-wa-dear-friend-no-yume-wo-minai.webp"
+        },
+        {
+          "id": "tensei-shitara-slime-datta-ken-soukai-no-namida-hen",
+          "title": "Tensei Shitara Slime Datta Ken: Soukai no Namida-hen",
+          "image": "images/tensei-shitara-slime-datta-ken-soukai-no-namida-hen.webp"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "langkhao-anime-vote",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "images": "node scripts/build-images.mjs",
+    "data": "node scripts/build-data.mjs --missing-images",
+    "build": "node scripts/build-data.mjs && node scripts/build-images.mjs && node scripts/build-data.mjs --missing-images"
+  },
+  "devDependencies": {
+    "sharp": "^0.35.6"
+  }
+}

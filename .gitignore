@@ -1,0 +1,8 @@
+node_modules/
+# รูปต้นฉบับ (ใช้ scripts/build-images.mjs แปลงเป็น images/*.webp)
+image/
+
+# ความลับ ห้าม commit
+*.env
+.env*
+secret*

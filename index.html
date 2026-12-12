@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0f1020">
+  <title>โหวตอนิเมะ — หลังเขาท้ายปี</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Community Anime Awards</p>
+      <h1 id="poll-title">หลังเขาท้ายปี</h1>
+      <p class="lead">เลือกเรื่องที่ชอบที่สุดในแต่ละหมวด <strong>หมวดละไม่เกิน <span id="max-hint">2</span> เรื่อง</strong>
+        หมวดไหนไม่ได้ดูข้ามได้ เลือกครบแล้วกดส่งได้ครั้งเดียว</p>
+    </div>
+  </header>
+
+  <nav class="cat-nav" id="cat-nav" aria-label="หมวด"></nav>
+
+  <main class="wrap" id="main">
+    <div class="state" id="loading">กำลังโหลด…</div>
+  </main>
+
+  <div class="bar" id="bar" hidden>
+    <div class="wrap bar-inner">
+      <div class="bar-count" id="bar-count" aria-live="polite">ยังไม่ได้เลือก</div>
+      <div class="bar-actions">
+        <button class="btn btn-ghost" id="clear-btn" type="button" disabled>ล้างทั้งหมด</button>
+        <button class="btn btn-primary" id="submit-btn" type="button" disabled>ส่งโหวต</button>
+      </div>
+    </div>
+  </div>
+
+  <dialog class="modal" id="confirm">
+    <form method="dialog" class="modal-body">
+      <h2>ยืนยันการโหวต</h2>
+      <p class="muted">ส่งแล้วแก้ไขไม่ได้ ตรวจรายการอีกครั้ง</p>
+      <div id="confirm-list" class="confirm-list"></div>
+      <p class="error" id="submit-error" role="alert" hidden></p>
+      <div class="modal-actions">
+        <button class="btn btn-ghost" value="cancel" type="submit">กลับไปแก้</button>
+        <button class="btn btn-primary" id="confirm-btn" type="button">ยืนยันส่งโหวต</button>
+      </div>
+    </form>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="assets/vote.js"></script>
+</body>
+</html>
