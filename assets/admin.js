@@ -26,6 +26,7 @@ if (SUPABASE_URL.includes('YOUR-PROJECT')) {
 const sb = createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
 let poll;
 let data; // { tally, summary, total }
+const posters = new Map(); // anime id -> image path
 
 // ---------- auth ----------
 // Supabase ล็อกอินด้วยอีเมล: พิมพ์แค่ชื่อผู้ใช้ได้ ระบบเติมโดเมนให้ (พิมพ์อีเมลเต็มก็ได้)
@@ -176,24 +177,48 @@ function renderTallies() {
   box.replaceChildren();
   for (const [catId, g] of groupByCategory()) {
     const ballots = data.summary[catId] ?? 0;
-    const top = g.rows[0]?.votes || 0;
-    const rows = ranked(g.rows).map((r) =>
-      el('div', { className: 'row' },
-        el('div', { className: 'row-rank', textContent: r.votes ? r.rank : '–' }),
-        el('div', { className: 'row-title' },
-          el('div', { className: 'row-fill', style: `width:${top ? (r.votes / top) * 100 : 0}%` }),
-          el('span', { textContent: r.title })),
-        el('div', { className: 'row-votes' },
-          fmt.format(r.votes), ' ',
-          el('small', { textContent: pct(r.votes, ballots) }))));
-    box.append(
-      el('details', { className: 'tally', open: true },
-        el('summary', {},
-          el('h2', { textContent: g.name }),
-          el('span', { className: 'muted', textContent: `${fmt.format(ballots)} บัตรโหวตหมวดนี้ (${pct(ballots, data.total)})` })),
-        el('div', { className: 'rows' }, ...rows)),
-    );
+    const max = g.rows[0]?.votes || 0;
+    const all = ranked(g.rows);
+    // 5 อันดับแรก (รวมเรื่องที่คะแนนเสมออันดับ 5) เฉพาะเรื่องที่มีคะแนน
+    const top = all.filter((r) => r.votes > 0 && r.rank <= TOP_N);
+    const rest = all.filter((r) => !top.includes(r));
+
+    const card = el('section', { className: 'tally' },
+      el('div', { className: 'tally-head' },
+        el('h2', { textContent: g.name }),
+        el('span', { className: 'muted', textContent: `${fmt.format(ballots)} บัตร (${pct(ballots, data.total)})` })),
+      top.length
+        ? el('ol', { className: 'top' }, ...top.map((r) => topRow(r, max, ballots)))
+        : el('p', { className: 'muted empty', textContent: 'ยังไม่มีคะแนนในหมวดนี้' }));
+
+    if (rest.length && top.length) {
+      card.append(
+        el('details', { className: 'more' },
+          el('summary', { textContent: `ดูอันดับอื่น (${rest.length})` }),
+          el('ol', { className: 'top compact' }, ...rest.map((r) => topRow(r, max, ballots, true)))));
+    }
+    box.append(card);
   }
+}
+
+const TOP_N = 5;
+
+function topRow(r, max, ballots, compact = false) {
+  const img = posters.get(r.anime_id);
+  return el('li', { className: `top-row${r.rank === 1 && r.votes ? ' first' : ''}` },
+    el('span', { className: 'top-rank', textContent: r.votes ? r.rank : '–' }),
+    compact
+      ? null
+      : img
+        ? el('img', { className: 'top-thumb', src: img, alt: '', loading: 'lazy' })
+        : el('span', { className: 'top-thumb' }),
+    el('div', { className: 'top-main' },
+      el('div', { className: 'top-title', textContent: r.title, title: r.title }),
+      el('div', { className: 'top-bar' },
+        el('div', { className: 'top-fill', style: `width:${max ? (r.votes / max) * 100 : 0}%` }))),
+    el('div', { className: 'row-votes' },
+      fmt.format(r.votes), el('br'),
+      el('small', { textContent: pct(r.votes, ballots) })));
 }
 
 // ---------- CSV ----------
@@ -268,6 +293,7 @@ async function exportRaw(btn) {
 // ---------- boot ----------
 try {
   poll = await (await fetch('data/poll.json', { cache: 'no-cache' })).json();
+  for (const c of poll.categories) for (const o of c.options) if (o.image) posters.set(o.id, o.image);
 } catch {
   message('โหลดข้อมูลไม่สำเร็จ', 'ไม่พบ data/poll.json');
   throw new Error('poll.json');
