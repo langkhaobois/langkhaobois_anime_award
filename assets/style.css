@@ -100,7 +100,7 @@ button { font: inherit; color: inherit; }
 }
 
 /* ---------- categories ---------- */
-main { padding-top: 8px; padding-bottom: calc(var(--bar-h) + 32px + env(safe-area-inset-bottom)); }
+main.wrap { padding-top: 8px; padding-bottom: calc(var(--bar-h) + 32px + env(safe-area-inset-bottom, 0px)); }
 .cat { margin: 22px 0 30px; }
 .cat-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 .cat h2 { margin: 0; font-size: 20px; line-height: 1.3; }
