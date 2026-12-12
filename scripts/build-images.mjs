@@ -82,6 +82,17 @@ for (const [id, src] of chosen) {
   made++;
 }
 
+// โลโก้คอมมูนิตี้: logo.png → ไฟล์สำหรับหัวเว็บ, favicon และไอคอนหน้าจอโฮมมือถือ
+const LOGO = join(ROOT, 'logo.png');
+if (existsSync(LOGO)) {
+  const A = join(ROOT, 'assets');
+  await sharp(LOGO).resize(256, 256).webp({ quality: 85 }).toFile(join(A, 'logo.webp'));
+  await sharp(LOGO).resize(64, 64).png().toFile(join(A, 'favicon.png'));
+  await sharp(LOGO).resize(180, 180).png().toFile(join(A, 'apple-touch-icon.png'));
+  await sharp(LOGO).resize(600, 600).jpeg({ quality: 85 }).toFile(join(A, 'og.jpg'));
+  console.log('โลโก้: assets/logo.webp, favicon.png, apple-touch-icon.png, og.jpg');
+}
+
 const kb = (n) => `${Math.round(n / 1024)} KB`;
 console.log(`รูปต้นฉบับ ${files.length} ไฟล์ → ${chosen.size}/${titles.size} เรื่อง`);
 console.log(`แปลงใหม่ ${made} ไฟล์${made ? ` (${kb(inBytes)} → ${kb(outBytes)})` : ''}, ข้าม ${skipped} ไฟล์ที่ไม่ได้เปลี่ยน`);
