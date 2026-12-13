@@ -14,6 +14,8 @@ const POLL = {
   id: 'langkhao-2026',
   title: 'หลังเขาท้ายปี — Anime Awards 2026',
   maxChoicesPerCategory: 2,
+  // หมดเวลาโหวต 24 ธ.ค. 2026 เวลา 23:59 น. เวลาไทย (หน้าเว็บนับถอยหลังและปิดปุ่มส่ง) ใส่ null ถ้าไม่มีกำหนด
+  closesAt: '2026-12-25T00:00:00+07:00',
 };
 
 // ชื่อหมวดที่ต้องการให้เลือกได้ต่างจากค่าเริ่มต้น เช่น { 'Movie': 3 }
@@ -91,6 +93,7 @@ const option = (title) => {
 const out = {
   pollId: POLL.id,
   title: POLL.title,
+  closesAt: POLL.closesAt,
   categories: categories.map((c) => {
     if (c.titles.length !== c.declared) {
       console.warn(`! ${c.name}: ระบุ ${c.declared} เรื่อง แต่พบ ${c.titles.length}`);

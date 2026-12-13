@@ -68,6 +68,11 @@ npm run build        # = แปลงรูป + สร้าง poll.json ใ�
 
 ## เปิด/ปิดรับโหวต
 
+**หมดเวลาอัตโนมัติ:** ตั้งไว้ที่ `POLL.closesAt` ใน `scripts/build-data.mjs` (ตอนนี้ `2026-12-25T00:00:00+07:00` = 24 ธ.ค. 23:59 น. เวลาไทย)
+แก้แล้วรัน `node scripts/build-data.mjs` แล้ว push หน้าเว็บจะนับถอยหลัง และเมื่อหมดเวลาจะกดส่งไม่ได้
+(ใช้นาฬิกาของเครื่องผู้โหวต ฐานข้อมูลไม่ได้ตรวจเวลา ถ้าต้องการปิดแบบเด็ดขาดให้ใช้คำสั่งด้านล่างหลังหมดเวลา)
+
+
 ```sql
 update public.polls set is_open = false where id = 'langkhao-2026';  -- ปิด
 update public.polls set is_open = true  where id = 'langkhao-2026';  -- เปิด

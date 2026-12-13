@@ -82,6 +82,57 @@ async function isPollOpen() {
   }
 }
 
+// ---------- countdown ----------
+let closesAt = null; // ms
+let countdownTimer;
+const isClosed = () => closesAt != null && Date.now() >= closesAt;
+const pad = (n) => String(n).padStart(2, '0');
+
+function deadlineText() {
+  // แสดงเป็น 23:59 ของวันสุดท้าย (เวลาปิดจริงคือเที่ยงคืน)
+  const d = new Date(closesAt - 60_000);
+  const date = d.toLocaleDateString('th-TH', { timeZone: 'Asia/Bangkok', day: 'numeric', month: 'short', year: 'numeric' });
+  const time = d.toLocaleTimeString('th-TH', { timeZone: 'Asia/Bangkok', hour: '2-digit', minute: '2-digit', hour12: false });
+  return `${date} ${time} น. (เวลาไทย)`;
+}
+
+function startCountdown() {
+  const box = $('#countdown');
+  if (closesAt == null) return;
+  box.hidden = false;
+  $('#cd-deadline').textContent = `ปิดรับโหวต ${deadlineText()}`;
+  const tick = () => {
+    const left = closesAt - Date.now();
+    if (left <= 0) {
+      clearInterval(countdownTimer);
+      box.classList.add('ended');
+      $('#cd-label').textContent = 'ปิดรับโหวตแล้ว';
+      $('#cd-units').hidden = true;
+      $('#bar-deadline').textContent = 'ปิดรับโหวตแล้ว';
+      onClosed();
+      return;
+    }
+    const s = Math.floor(left / 1000);
+    const d = Math.floor(s / 86400), h = Math.floor((s % 86400) / 3600), m = Math.floor((s % 3600) / 60), sec = s % 60;
+    $('#cd-d').textContent = d;
+    $('#cd-h').textContent = pad(h);
+    $('#cd-m').textContent = pad(m);
+    $('#cd-s').textContent = pad(sec);
+    box.classList.toggle('urgent', left < 3600_000);
+    $('#bar-deadline').textContent =
+      `ปิดใน ${d ? `${d} วัน ` : ''}${pad(h)}:${pad(m)}:${pad(sec)}`;
+  };
+  tick();
+  countdownTimer = setInterval(tick, 1000);
+}
+
+// หมดเวลา (ใช้นาฬิกาของเครื่องผู้โหวต): ปิดปุ่มส่ง แต่ยังเปิดดูรายการได้
+function onClosed() {
+  if (dialog.open) dialog.close();
+  submitBtn.disabled = true;
+  submitBtn.textContent = 'หมดเวลาโหวต';
+}
+
 const ERRORS = {
   poll_closed: 'ปิดรับโหวตแล้ว',
   empty_ballot: 'ยังไม่ได้เลือกเรื่องใดเลย',
@@ -255,7 +306,7 @@ function refresh() {
   barCount.innerHTML = total
     ? `เลือกแล้ว <b>${total}</b> เรื่อง · <b>${cats}</b>/${poll.categories.length} หมวด`
     : 'ยังไม่ได้เลือก';
-  submitBtn.disabled = total === 0;
+  submitBtn.disabled = total === 0 || isClosed();
   $('#clear-btn').disabled = total === 0;
 }
 
@@ -313,6 +364,7 @@ submitBtn.addEventListener('click', () => {
 confirmBtn.addEventListener('click', async () => {
   const selections = selectionsObject();
   if (!Object.keys(selections).length) return;
+  if (isClosed()) { onClosed(); return; }
   confirmBtn.disabled = true;
   confirmBtn.textContent = 'กำลังส่ง…';
   submitError.hidden = true;
@@ -372,9 +424,12 @@ async function boot() {
   const maxes = new Set(poll.categories.map((c) => c.maxChoices));
   if (maxes.size === 1) $('#max-hint').textContent = [...maxes][0];
 
+  closesAt = poll.closesAt ? Date.parse(poll.closesAt) : null;
+
   const voted = store.get(key('voted'));
   if (voted) {
     renderVoted(voted.selections, false);
+    startCountdown();
     return;
   }
 
@@ -385,6 +440,7 @@ async function boot() {
 
   loadDraft();
   renderBallot();
+  startCountdown();
 }
 
 boot();

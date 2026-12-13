@@ -20,6 +20,7 @@
 }
 
 * { box-sizing: border-box; }
+[hidden] { display: none !important; }
 html { scroll-padding-top: calc(var(--nav-h) + 12px); -webkit-text-size-adjust: 100%; }
 body {
   margin: 0;
@@ -40,7 +41,8 @@ button { font: inherit; color: inherit; }
     radial-gradient(90% 120% at 100% 0%, rgba(var(--accent-rgb), .22), transparent 60%),
     radial-gradient(70% 100% at 0% 0%, rgba(var(--accent-rgb), .08), transparent 60%);
 }
-.hero-inner { display: flex; align-items: center; gap: 18px; }
+.hero-inner { display: flex; flex-wrap: wrap; align-items: center; gap: 18px; }
+.hero-inner > div:not(.countdown) { flex: 1; min-width: 0; }
 .logo {
   flex: none;
   width: 88px;
@@ -63,6 +65,26 @@ button { font: inherit; color: inherit; }
 .hero h1 { margin: 0 0 8px; font-size: clamp(26px, 6vw, 38px); line-height: 1.2; }
 .lead { margin: 0; color: #d8cfc4; font-size: 15px; }
 .lead strong { color: var(--text); }
+
+/* ---------- countdown ---------- */
+.countdown { flex-basis: 100%; }
+.cd-label { font-size: 13px; color: var(--muted); margin-bottom: 6px; }
+.cd-units { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; max-width: 420px; }
+.cd-unit {
+  padding: 6px 4px 5px;
+  border-radius: 12px;
+  background: rgba(var(--accent-rgb), .12);
+  border: 1px solid rgba(var(--accent-rgb), .3);
+  text-align: center;
+  line-height: 1.1;
+}
+.cd-unit b { display: block; font-size: 24px; font-variant-numeric: tabular-nums; color: var(--accent); }
+.cd-unit span { font-size: 11px; color: var(--muted); }
+.cd-deadline { font-size: 12px; margin-top: 6px; }
+.countdown.urgent .cd-unit { background: rgba(var(--accent-rgb), .25); animation: cd-pulse 1s ease-in-out infinite alternate; }
+@keyframes cd-pulse { to { border-color: var(--accent); } }
+.countdown.ended .cd-label { font-size: 16px; font-weight: 700; color: var(--accent); margin: 0; }
+@media (prefers-reduced-motion: reduce) { .countdown.urgent .cd-unit { animation: none; } }
 
 /* ---------- category nav ---------- */
 .cat-nav {
@@ -247,7 +269,10 @@ main.wrap { padding-top: 8px; padding-bottom: calc(var(--bar-h) + 32px + env(saf
   padding-bottom: env(safe-area-inset-bottom);
 }
 .bar-inner { height: var(--bar-h); display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.bar-info { min-width: 0; }
 .bar-count { font-size: 14px; color: var(--muted); min-width: 0; }
+.bar-deadline { font-size: 12px; color: var(--accent); font-variant-numeric: tabular-nums; }
+.bar-deadline:empty { display: none; }
 .bar-actions { display: flex; gap: 8px; flex: none; }
 @media (max-width: 400px) { .bar-actions .btn { padding: 12px 14px; } .bar-count { font-size: 13px; } }
 .bar-count b { color: var(--text); }

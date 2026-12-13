@@ -28,6 +28,16 @@
       <p class="lead">เลือกเรื่องที่ชอบที่สุดในแต่ละหมวด <strong>หมวดละไม่เกิน <span id="max-hint">2</span> เรื่อง</strong>
         หมวดไหนไม่ได้ดูข้ามได้ เลือกครบแล้วกดส่งได้ครั้งเดียว</p>
       </div>
+      <div class="countdown" id="countdown" hidden>
+        <div class="cd-label" id="cd-label">เหลือเวลาโหวต</div>
+        <div class="cd-units" id="cd-units" aria-live="off">
+          <div class="cd-unit"><b id="cd-d">0</b><span>วัน</span></div>
+          <div class="cd-unit"><b id="cd-h">00</b><span>ชั่วโมง</span></div>
+          <div class="cd-unit"><b id="cd-m">00</b><span>นาที</span></div>
+          <div class="cd-unit"><b id="cd-s">00</b><span>วินาที</span></div>
+        </div>
+        <div class="cd-deadline muted" id="cd-deadline"></div>
+      </div>
     </div>
   </header>
 
@@ -39,7 +49,10 @@
 
   <div class="bar" id="bar" hidden>
     <div class="wrap bar-inner">
-      <div class="bar-count" id="bar-count" aria-live="polite">ยังไม่ได้เลือก</div>
+      <div class="bar-info">
+        <div class="bar-count" id="bar-count" aria-live="polite">ยังไม่ได้เลือก</div>
+        <div class="bar-deadline" id="bar-deadline"></div>
+      </div>
       <div class="bar-actions">
         <button class="btn btn-ghost" id="clear-btn" type="button" disabled>ล้างทั้งหมด</button>
         <button class="btn btn-primary" id="submit-btn" type="button" disabled>ส่งโหวต</button>
